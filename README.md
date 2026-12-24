@@ -1,16 +1,29 @@
-## Hi there 👋
+# Morning, I'm PeruDixon ✌️
 
-<!--
-**PeruDixon/PeruDixon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Database engineer · Python & PyTorch
 
-Here are some ideas to get you started:
+I'm a database engineer. Stay curious. Writing from Turin.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Things I build with
+
+- HTML & CSS
+- Go & Docker
+- Python
+- R
+- Java
+- Scala
+- Python & Django
+
+## Curious about
+
+- Linux
+- type systems
+- performance
+
+## About me
+
+- 🔭 Currently building a browser extension
+- 🌱 Learning Italian and Thai
+- 💬 Ask me about clean code
+
+_That's all for now — have a great day._
